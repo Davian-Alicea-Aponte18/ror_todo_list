@@ -1,0 +1,21 @@
+<div class="card" style="max-width: 36rem;">
+  <div class="card-header d-flex justify-content-between align-items-center">
+    <h1 class="h4 mb-0"><%= @task.title %></h1>
+    <% if not(@task.completed) %>
+        <span class="badge text-bg-warning">Incomplete</span>
+    <% else %>
+        <span class="badge text-bg-success">Complete</span>
+    <% end %>
+  </div>
+  <div class="card-body">
+    <h2 class="h6 text-body-secondary">Description</h2>
+    <p class="card-text"><%= @task.description %></p>
+  </div>
+  <div class="card-footer d-flex justify-content-between align-items-center">
+    <a href="#" class="btn btn-outline-secondary btn-sm">Back to Tasks</a>
+    <small class="text-body-secondary text-end">
+      Created: December 8, 2026 at 10:15 PM<br>
+      Updated: December 10, 2026 at 6:30 AM
+    </small>
+  </div>
+</div>
